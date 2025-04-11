@@ -51,10 +51,12 @@ However, any chemistry-related feature not listed here is likely too advanced fo
   	- [ ] Periodic table for element selection to hotbar
 	- [ ] Chemical reaction analyzer
 	- [ ] Custom world size
+	- [ ] Bond energy database
+		- Also useful for internal testing
 - Tutorials
 	- [x] Basic controls
 	- [x] Tools
-	- Chemistry Guides
+	- Chemistry Guides?
 		- [ ] Valence & octet rule
 		- [ ] Bond energy
 		- [ ] Coupled reactions
@@ -70,3 +72,6 @@ However, any chemistry-related feature not listed here is likely too advanced fo
 	- [ ] Simulation (setting) presets
 		- Allows to customize the simulation's level of accuracy
 	- [ ] Save and load simulation
+	- Sound effects
+		- [ ] Simulation
+		- [ ] UI
