@@ -4,8 +4,10 @@ I'm mainly using version numbers to track the project's development, not as an e
 
 For versions marked as future version, checked items have already been published to the website.
 
-### 0.5.2 - future version
-- [ ] Make physical bond strength (physical bond stiffness relative to atom masses) depend on chemical bond strength (shown as bond thickness)
+### 0.6.0 - future version
+- [ ] Bond strength database
+    - See and compare every possible bond in the game and their bond strength.
+    - Can be used to better spot discrepancies from real world chemistry.
 - [x] Add exit to title screen button
 
 ### 0.5.1 - April 7, 2025
