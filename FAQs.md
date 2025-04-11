@@ -1,4 +1,4 @@
-This page is **WIP**, more questions will be added.
+This page is a draft **WIP**, more questions will be added.
 
 ## General Questions
 
@@ -38,6 +38,10 @@ TODO
 ## Feature-specific Questions
 
 Features and **possible** feature features are listed at the [feature list](https://github.com/AlienAuthor2054/Chemistry-Sandbox/wiki/Feature-List). This section serves for deeper discussion about them (including others not listed there).
+
+### More elements
+
+TODO
 
 ### Simulation thermometer
 
