@@ -4,7 +4,7 @@ I'm mainly using version numbers to track the project's development, not as an e
 
 For versions marked as future version, checked items have already been published to the website.
 
-### 0.6.0 - future version
+## 0.6.0 - future version
 - [ ] Bond strength database
     - See and compare every possible bond in the game and their bond strength.
     - Can be used to better spot discrepancies from real world chemistry.
