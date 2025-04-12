@@ -10,11 +10,13 @@ TODO: Write project backstory here
 
 ### What's the plan?
 
-TODO
+In the near term, any planned (tentative) features for the next version are displayed in the [changelog](https://github.com/AlienAuthor2054/Chemistry-Sandbox/wiki/Changelog).
+
+Beyond that, possible features to be added are in the [feature list](https://github.com/AlienAuthor2054/Chemistry-Sandbox/wiki/Feature-List).
 
 ### Are you a chemistry expert?
 
-TODO
+No. Aside from high school General Chemistry courses taken, I've dug deeper into facets of chemistry related to this project.
 
 ### Will there be minigames, quizzes, point/score system, levels, etc.?
 
@@ -41,7 +43,11 @@ Features and **possible** feature features are listed at the [feature list](http
 
 ### More elements
 
-TODO
+- Halogens (chlorine, fluorine, and bromine) are the easiest to add.
+- Elements like phosphorus and sulfur exhibit hypervalency.
+- Most alkali and alkaline earth metals bonding is ionic.
+
+There will be a time where the hotbar cannot contain all the elements. Instead, it will show a subset of the 'inventory' of all the elements.
 
 ### Simulation thermometer
 
