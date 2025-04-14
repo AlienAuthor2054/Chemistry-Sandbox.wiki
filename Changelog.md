@@ -12,6 +12,7 @@ Items in versions marked as future version are tentative. Checked items have alr
 ## 0.5.2 - future version
 - [ ] Visualize atom to spawn in element hotbar
 - [x] Add exit to title screen button
+- [x] Fix pixelated look on zoomed in atoms
 
 ### 0.5.1 - April 7, 2025
 - Revise tutorial stages
