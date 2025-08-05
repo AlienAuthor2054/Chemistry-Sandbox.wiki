@@ -2,12 +2,17 @@ This page is intended for user-facing changes. For a more detailed history of th
 
 I'm mainly using version numbers to track the project's development, not as an explicit release. The website generally updates more than once per version.
 
-Items in versions marked as future version are tentative. Checked items have already been published to the website. 
+### 0.6.1 - July 17, 2025
+- Use bond database for bond evaluation
+   - Replaces previous dynamic calculation of bond data
+- Scale interatomic repulsion force to atom radii
 
-### 0.6.0 - future version
-- [ ] Bond strength database
-    - See and compare every possible bond in the game and their bond strength.
-    - Can be used to better spot discrepancies from real world chemistry.
+### 0.6.0 - June 29, 2025
+- Decrease bond attraction as it stretches
+- Scale forces with atomic mass
+- Prevent atom stacking
+- Quadruple physics frame rate
+- Prevent atom spawn attempt w/o selected element
 
 ### 0.5.2 - June 21, 2025
 - Visualize atom to spawn in element hotbar
